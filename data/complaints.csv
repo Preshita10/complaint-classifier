@@ -1,0 +1,166 @@
+complaint_text,category,sub_category,resolution,priority
+Search results don’t load anything anymore.,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Return rejected for 'policy changed after purchase',Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Can’t apply filters while browsing products.,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Low
+Signature forged on delivery confirmation,Delivery Problem,Shipping,Initiate a carrier investigation and reship or refund within 3–5 business days.,Medium
+Product material completely different from description,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Renewal receipt sent to wrong email,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Address validation rejects correct addresses,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Carrier left package at foreclosed property,Delivery Problem,Shipping,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Return items lost by carrier but no resolution,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,Medium
+Form labels mismatch with input fields,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Account security audit logs missing,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Item arrived with chemical smell/off-gassing,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+Account takeover with minimal verification,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Coupon didn't stack with clearance items,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,Medium
+System declined my payment without any reason. and I need help urgently,Billing Issue,Payments,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Free trial required social media post,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Error message keeps popping up during login. which is unacceptable,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Low
+Return requires product photos but no option to upload,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Login required error appears for guest checkout,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Password requirements too restrictive,Account Access,Account,Verify identity and restore account access; reset credentials securely.,Low
+Promo email had broken redemption link,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+Password emailed in confirmation message,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Password change forces unnecessary complexity,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Two-factor authentication codes not arriving,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Checkout shows 'payment successful' but order not created,Billing Issue,Payments,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Checkout applies wrong bulk discount,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Clothing colors drastically different from photos,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+Tracking shows 'delivered to parcel room' but none exists,Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+App is extremely slow today. despite following all instructions,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Gift options disappear at payment step,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Can’t apply filters while browsing products. and I don't know what to do next,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Medium
+Website allows backorder but manufacturer discontinued,General Inquiry,Inventory,Provide detailed information and connect customer with appropriate team if needed.,Medium
+Only part of my order arrived — the rest is missing. — this is very frustrating,General Inquiry,Order Issues,Provide detailed information and connect customer with appropriate team if needed.,High
+Received expired medication,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Account suddenly locked for no reason. and I don't know what to do next,Account Access,Account & Shipping,Verify identity and restore account access; reset credentials securely.,High
+Toy broke during normal use as intended,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Handwritten message was illegible,Delivery Problem,Special Requests,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Delivery notification lists incorrect recipient name,Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Price showed discount from inflated MSRP,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+Cart empties automatically after adding items,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Auto-renewal uses wrong currency,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+The app froze during checkout and now my cart is empty. and I need help urgently,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Low
+Your support team said I’d get refunded — it's been a week. despite following all instructions,Refund Request,Refunds,Process refund to original payment method within 3–5 business days.,Medium
+Toy arrived with choking hazards not disclosed,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+I’m stuck on the loading screen forever. and I don't know what to do next,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Medium
+Auto-renewal uses old card on file,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Product materials degrade abnormally fast,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+Cancelation page gives 404 error,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+Error message keeps popping up during login. and there's no explanation anywhere,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+I clicked on a 15% off ad and it vanished at checkout. and I need help urgently,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+There are defects in the stitching of this garment. and I don't know what to do next,Product Defect,Product Issues,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+Password reset link expires immediately,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Received wrong regional power cable,General Inquiry,Inventory,Provide detailed information and connect customer with appropriate team if needed.,High
+It looks like a returned item — packaging was already opened. even after multiple attempts,Product Defect,Product Issues,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+Account creation allows obvious fake emails,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Payment method country restriction not stated,Billing Issue,Payments,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+Promo required following social accounts,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+Site logs me out randomly. despite following all instructions,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Trial auto-converted without reminder,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+Package scanned as 'loaded on wrong truck' repeatedly,Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Login page vulnerable to XSS attacks,Account Access,Account,Verify identity and restore account access; reset credentials securely.,Medium
+Website crashes every time I add to cart. and I need help urgently,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Medium
+Subscription renewed after death,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+The app froze during checkout and now my cart is empty. despite following all instructions,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Refund issued to wrong currency wallet,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Promo showed '50% off' but only 30% applied,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+Login page doesn't time out properly,Account Access,Account,Verify identity and restore account access; reset credentials securely.,Medium
+Cosmetics caused reaction despite 'hypoallergenic',Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Return rejected for being 'too late' despite on time,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Account recovery asks impossible questions,Account Access,Account,Verify identity and restore account access; reset credentials securely.,Medium
+Site logs me out randomly. which is unacceptable,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Medium
+Error message keeps popping up during login. — this is very frustrating,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Coupon only worked on mobile app (not web),General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,Medium
+Package scanned 'left at front desk' but no desk exists,Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Credit card fields reject valid numbers,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,Medium
+Account shows expired but still bills,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+Package delivered to demolished address,Delivery Problem,Shipping,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Refund delayed due to 'third-party seller',Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Payment authorization disappeared from history,Billing Issue,Payments,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Auto-renewal charges tax suddenly,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Return requires original gift receipt unavailable,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Device arrived with critical firmware bugs,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Product page shows 10+ available but can't add to cart,General Inquiry,Inventory,Provide detailed information and connect customer with appropriate team if needed.,Medium
+Payment method verification charge not refunded,Billing Issue,Payments,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Product dimensions incorrect by more than 25%,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+Refund missing return shipping reimbursement,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Shipping options fail to load at checkout,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Site logs me out randomly. and I need help urgently,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Carrier delivered to wrong floor in apartment,Delivery Problem,Shipping,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Search results don’t load anything anymore. and it's really disappointing,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Medium
+Website shows 'available to ship' but actually made-to-order,General Inquiry,Inventory,Provide detailed information and connect customer with appropriate team if needed.,Medium
+Seasonal item removed before season ended,General Inquiry,Inventory,Provide detailed information and connect customer with appropriate team if needed.,High
+Transaction failed but my card got debited anyway. please fix this ASAP,Billing Issue,Payments,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Why was a restocking fee deducted from my refund? and I need help urgently,Refund Request,Refunds,Process refund to original payment method within 3–5 business days.,High
+Can’t apply filters while browsing products. even after multiple attempts,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Checkout button is unresponsive.,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Medium
+Pre-owned item sent without disclosure,General Inquiry,Inventory,Provide detailed information and connect customer with appropriate team if needed.,High
+Page reload loses applied discounts,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Return requires receipt despite online account,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Return shipping costs deducted without warning,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Personalized dates were formatted wrong,Delivery Problem,Special Requests,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Login session expires too quickly,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Return label charges return shipping despite free returns,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Site logs me out randomly. and there's no explanation anywhere,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Browser autofill breaks form validation,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Tracking shows 'delivered' but nothing received,Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Account cancellation not synced with billing,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Clothing arrived with undisclosed 'final sale',Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Promo items had different specs,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+Checkout showed different amount than charged,Billing Issue,Payments,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+Address auto-correct changed valid input,Delivery Problem,Shipping,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Password change doesn't log out devices,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Tracking number from merchant doesn't work with carrier,Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Price increased right before sale started,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+App is extremely slow today. even after multiple attempts,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Low
+You promised a refund 10 days ago — still nothing in my account. and it's really disappointing,Refund Request,Refunds,Process refund to original payment method within 3–5 business days.,High
+Product photos show features that don't exist,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+It has a foul odor like chemicals. and I don't know what to do next,Product Defect,Product Issues,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Credit card scanning feature fails,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Checkout page shows expired security certificate,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Product arrived with undisclosed size limitations,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Password sharing allowed between accounts,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Checkout suggests wrong saved addresses,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Return tracking never updates after drop-off,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Billing and shipping addresses keep getting swapped. please fix this ASAP,Account Access,Account & Shipping,Verify identity and restore account access; reset credentials securely.,High
+"Tracking says delivered, but nothing is at my door. and it's really disappointing",Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Search results don’t load anything anymore. despite following all instructions,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Username recovery feature broken,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Account recovery options outdated,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+Price mistake on multi-pack items,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+Site logs me out randomly. even after multiple attempts,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Can’t apply filters while browsing products. please fix this ASAP,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Checkout autofills old billing addresses,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Product shows 'limited stock' at all locations,General Inquiry,Inventory,Provide detailed information and connect customer with appropriate team if needed.,High
+Order status says 'shipped' but merchant can't provide tracking,Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+I received store credit instead of a cash refund I requested. which is unacceptable,Refund Request,Refunds,Process refund to original payment method within 3–5 business days.,High
+Tracking shows 'available for pickup' at wrong location,Delivery Problem,Order Tracking,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Checkout loops back to cart repeatedly,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,Medium
+Signature required but delivered to wrong person,Delivery Problem,Shipping,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+Delivery left outside security gate,Delivery Problem,Special Requests,Initiate a carrier investigation and reship or refund within 3–5 business days.,Medium
+Food product contained insect contamination,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+Trial required facial recognition,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+Carrier delivered to wrong business hours,Delivery Problem,Shipping,Initiate a carrier investigation and reship or refund within 3–5 business days.,High
+One-click purchase triggers accidentally,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,Medium
+Error message keeps popping up during login. and I need help urgently,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+I didn’t approve this transaction. please fix this ASAP,Billing Issue,Payments,Review and correct the billing record; issue refund if applicable within 5 business days.,Medium
+Checkout progress bar gets stuck at 99%,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Biometric login fails consistently,Account Access,Account,Verify identity and restore account access; reset credentials securely.,Medium
+Delivery instructions were cut off in app,Delivery Problem,Special Requests,Initiate a carrier investigation and reship or refund within 3–5 business days.,Low
+Checkout shows wrong estimated delivery,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+I’m stuck on the loading screen forever. which is unacceptable,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,High
+Quantity selector breaks at checkout,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,Medium
+Return portal asks for unreasonable documentation,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,Medium
+Product key features don't actually exist,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Return label has incorrect customs declaration,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Product arrived with undisclosed subscription,Product Defect,Product Quality,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,High
+Coupon required account creation at checkout,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,Medium
+Can’t apply filters while browsing products. — this is very frustrating,Service Outage,Technical Issues,Activate incident response; post status updates every 30 minutes until resolved.,Low
+Checkout shows expired promotion codes,Technical Support,Checkout,Escalate to engineering team; provide a workaround or fix ETA within 24 hours.,High
+Subscription renewed after class action,Billing Issue,Subscriptions,Review and correct the billing record; issue refund if applicable within 5 business days.,High
+Early access sale had broken password system,General Inquiry,Promotions,Provide detailed information and connect customer with appropriate team if needed.,High
+Return portal forces unnecessary exchange first,Refund Request,Returns,Process refund to original payment method within 3–5 business days.,High
+Password rules differ across platforms,Account Access,Account,Verify identity and restore account access; reset credentials securely.,High
+The zipper broke the first time I used the bag. and I need help urgently,Product Defect,Product Issues,Arrange a replacement with prepaid return label; escalate quality issue to supplier.,Medium
+I received store credit instead of a cash refund I requested. please fix this ASAP,Refund Request,Refunds,Process refund to original payment method within 3–5 business days.,High

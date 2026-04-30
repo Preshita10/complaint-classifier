@@ -1,0 +1,208 @@
+# ComplaintIQ — Customer Complaint Classifier
+
+> A full-stack AI complaint classification system using Hybrid RAG (FAISS + TF-IDF) and Groq Llama 3.3-70B. Classifies customer complaints into multiple categories, assigns priority using explicit business rules, routes to the correct department(s), and generates a unique ticket ID for every submission.
+
+---
+
+## Features
+
+- **Multi-label classification** — a single complaint spanning multiple issues (e.g. billing + delivery) is detected and classified into all relevant categories simultaneously
+- **Hybrid RAG retrieval** — FAISS dense search + TF-IDF sparse search with weighted score fusion (60/40)
+- **Department routing** — each classified category is automatically routed to the correct team (Billing, Logistics, Tech Support, etc.)
+- **Explicit priority rules** — High / Medium / Low assigned by defined business rules, not LLM guesswork
+- **Ticket ID generation** — every classified complaint gets a unique reference ID (e.g. `CC-2026-1042`)
+- **Confidence scoring** — calibrated confidence value with every prediction
+- **Session Analytics** — live dashboard showing KPIs, category distribution and priority breakdown for the current session
+- **Bulk Upload** — upload a CSV of complaints and classify all rows at once, download results
+- **Rule-based fallback** — graceful degradation if the Groq API is unavailable
+- **Docker support** — single-command deployment
+- **16-check evaluation suite** — automated pass/fail report across all components
+
+---
+
+## Architecture
+
+```
+Customer Complaint (text input)
+        │
+        ▼
+┌─────────────────────┐
+│   Preprocessor      │  clean_text() → get_embedding()
+│  all-MiniLM-L6-v2   │  384-dim vectors
+└──────────┬──────────┘
+           │
+     ┌─────┴──────┐
+     │            │
+     ▼            ▼
+┌─────────┐  ┌──────────┐
+│  FAISS  │  │  TF-IDF  │  Parallel dense + sparse retrieval
+│ (dense) │  │ (sparse) │
+└────┬────┘  └────┬─────┘
+     └──────┬──────┘
+            ▼
+┌───────────────────────┐
+│   Hybrid Fusion       │  Weighted sum → min-max normalisation
+└───────────┬───────────┘
+            ▼
+┌───────────────────────┐
+│   Prompt Builder      │  Few-shot prompt with retrieved examples
+│                       │  + explicit priority rules
+└───────────┬───────────┘
+            ▼
+┌───────────────────────┐
+│   Groq LLM            │  llama-3.3-70b-versatile
+│   (llm_classifier)    │  → Multi-label JSON output
+└───────────┬───────────┘
+            ▼
+┌───────────────────────┐
+│   Result              │  categories[], departments[],
+│                       │  priority, confidence, ticket ID,
+│                       │  reasoning, resolution, escalate
+└───────────────────────┘
+```
+
+---
+
+## Priority Rules
+
+Priority is assigned by explicit rules injected into the LLM prompt — not left to model guesswork:
+
+| Priority | Criteria |
+|----------|----------|
+| **High** | Direct financial loss, duplicate/unauthorized charge, account locked/compromised, complete service outage, legal or safety risk |
+| **Medium** | Order delayed, wrong item, app bug blocking a feature, product defect under warranty, partial refund dispute |
+| **Low** | General questions, informational requests, cosmetic issues, minor inconvenience, self-serviceable requests |
+
+Escalation triggers only when priority is High **and** involves financial loss, data breach, complete outage, or legal/safety risk.
+
+---
+
+## Quick Start
+
+### Option A — Docker (recommended)
+
+```bash
+git clone https://github.com/<your-username>/complaint-classifier.git
+cd complaint-classifier
+
+# Add your Groq API key
+cp .env.example .env
+# Edit .env → set GROQ_API_KEY=your_key_here
+
+# Build indexes then start
+docker compose up --build
+# Open http://localhost:8501
+```
+
+### Option B — Local
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+
+# Set your Groq API key in .env
+cp .env.example .env
+
+# Build FAISS + TF-IDF indexes (run once)
+python3 build_indexes.py
+
+# Launch
+streamlit run app.py
+```
+
+---
+
+## Dataset
+
+165 real labeled complaints from the [`Ataur77/ecommerce-customer-support`](https://huggingface.co/datasets/Ataur77/ecommerce-customer-support) HuggingFace dataset, mapped to 8 categories:
+
+| Category | Description |
+|----------|-------------|
+| Billing Issue | Incorrect charges, duplicate billing, invoice disputes |
+| Technical Support | App bugs, login errors, feature failures |
+| Delivery Problem | Late/missing packages, wrong address |
+| Product Defect | Damaged, faulty, or incorrect items |
+| Refund Request | Pending or disputed refunds |
+| Account Access | Locked accounts, password issues |
+| Service Outage | Platform downtime, complete unavailability |
+| General Inquiry | Informational and non-urgent requests |
+
+---
+
+## Folder Structure
+
+```
+complaint-classifier/
+├── data/
+│   ├── complaints.csv          # 165 real labeled complaints
+│   └── test_bulk.csv           # 45-row sample for bulk upload testing
+├── indexes/                    # Generated by build_indexes.py (git-ignored)
+├── src/
+│   ├── preprocessor.py         # Text cleaning + embedding
+│   ├── faiss_retriever.py      # Dense FAISS retrieval
+│   ├── tfidf_retriever.py      # Sparse TF-IDF retrieval
+│   ├── hybrid_retriever.py     # Score fusion pipeline
+│   ├── prompt_builder.py       # Few-shot prompts + priority rules
+│   ├── llm_classifier.py       # Groq API + multi-label output + fallback
+│   └── utils.py                # Shared helpers
+├── components/
+│   ├── result_card.py          # Multi-label result UI
+│   ├── similar_complaints.py   # Retrieved complaints panel
+│   └── metrics_panel.py        # Analytics components
+├── tests/                      # pytest test suite
+├── app.py                      # Streamlit application
+├── build_indexes.py            # Index builder
+├── evaluate.py                 # 16-check evaluation suite
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── .env.example
+```
+
+---
+
+## Tech Stack
+
+| Component | Technology |
+|-----------|------------|
+| UI | Streamlit |
+| Dense Retrieval | FAISS (faiss-cpu) |
+| Sparse Retrieval | scikit-learn TF-IDF |
+| Embeddings | sentence-transformers/all-MiniLM-L6-v2 |
+| LLM | Groq API — Llama 3.3-70B Versatile |
+| Visualisation | Plotly |
+| Dataset | HuggingFace Datasets |
+| Testing | pytest |
+| Containerisation | Docker + Docker Compose |
+
+---
+
+## Evaluation
+
+```bash
+python3 evaluate.py
+```
+
+16 automated checks across Data, FAISS, TF-IDF, Hybrid Retrieval, and LLM pipeline.
+
+---
+
+## Environment Variables
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+Get a free Groq API key at [console.groq.com](https://console.groq.com).
+
+---
+
+## Future Roadmap
+
+- [ ] REST API layer (FastAPI) for programmatic access
+- [ ] Persistent ticket storage with PostgreSQL
+- [ ] Feedback loop — agents flag wrong classifications to improve the system
+- [ ] BM25 as a third retrieval source
+- [ ] Slack/webhook integration for escalation alerts
+- [ ] Multi-language support with multilingual sentence-transformers
+- [ ] Fine-tuned embedding model on domain-specific complaint data
